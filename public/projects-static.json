@@ -11,7 +11,13 @@
       "id": "pulse-heartbeat",
       "name": "Pulse Heartbeat",
       "href": "https://ihelpmaybe.github.io/pulse-heartbeat/",
-      "note": "chain RPC"
+      "note": "PulseChain"
+    },
+    {
+      "id": "pulse-eth-heartbeat",
+      "name": "Pulse Eth Heartbeat",
+      "href": "https://ihelpmaybe.github.io/pulse-eth-heartbeat/",
+      "note": "Ethereum"
     },
     {
       "id": "hub",

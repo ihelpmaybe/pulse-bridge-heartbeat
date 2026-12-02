@@ -28,7 +28,10 @@ Not a transfer tracker (see 369 Scanner). Not the private corridor viz (`pls-eth
 ## Live
 
 - GitHub Pages: https://ihelpmaybe.github.io/pulse-bridge-heartbeat/
-- Hub tile: https://ihelpmaybe.github.io/
+- Repo: https://github.com/ihelpmaybe/pulse-bridge-heartbeat
+- Hub tile: https://ihelpmaybe.github.io/ (wired in `_hubTiles-gh.ts` — redeploy hub to show)
+
+Pages currently serve from `docs/` (OAuth lacked `workflow` scope for Actions). After editing `public/` or `lib/probe-core.mjs`, refresh `docs/` the same way (`public/*` + `probe-core.js` + `config.json`) before push — or grant `workflow` and switch back to the Actions deploy.
 
 ## Run locally
 
