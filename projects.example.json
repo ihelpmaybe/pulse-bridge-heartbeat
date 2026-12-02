@@ -1,0 +1,19 @@
+{
+  "deskBase": "http://127.0.0.1:8765",
+  "deskProjectsPath": "../tts/out/projects.json",
+  "currentId": "pulse-bridge-heartbeat",
+  "extras": [
+    {
+      "id": "pulse-bridge-heartbeat",
+      "name": "Pulse Bridge Heartbeat",
+      "href": "http://127.0.0.1:8788/",
+      "note": "this page"
+    },
+    {
+      "id": "pulse-heartbeat",
+      "name": "Pulse Heartbeat",
+      "href": "http://127.0.0.1:8787/",
+      "note": "chain RPC"
+    }
+  ]
+}

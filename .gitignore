@@ -1,0 +1,15 @@
+# Runtime probe history (regenerates locally)
+data/*
+!data/.gitignore
+
+# Local machine project menu (ship projects.example.json)
+projects.json
+
+# Node / OS
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.env.*

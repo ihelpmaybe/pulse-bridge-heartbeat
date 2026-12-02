@@ -1,0 +1,72 @@
+{
+  "network": "PulseChain ↔ Ethereum OmniBridge",
+  "probeIntervalMs": 60000,
+  "requestTimeoutMs": 8000,
+  "historyMaxSamples": 50000,
+  "eth": {
+    "chainId": 1,
+    "endpoints": [
+      {
+        "id": "eth-publicnode",
+        "name": "ETH PublicNode",
+        "url": "https://ethereum.publicnode.com",
+        "kind": "rpc"
+      },
+      {
+        "id": "eth-llama",
+        "name": "ETH LlamaRPC",
+        "url": "https://eth.llamarpc.com",
+        "kind": "rpc"
+      },
+      {
+        "id": "eth-cloudflare",
+        "name": "Cloudflare ETH",
+        "url": "https://cloudflare-eth.com",
+        "kind": "rpc"
+      }
+    ],
+    "contracts": {
+      "tokenMediator": "0x1715a3E4A142d8b698131108995174F37aEBA10D",
+      "plsMediator": "0xe20E337DB2a00b1C37139c873B92a0AAd3F468bF",
+      "amb": "0xd0764FAe29E0a6a96fF685f71CfC685456D5636c",
+      "validators": "0x2fa878ab3f87cc1c9737fc071108f904c0b0c95d"
+    }
+  },
+  "pls": {
+    "chainId": 369,
+    "endpoints": [
+      {
+        "id": "pls-official",
+        "name": "rpc.pulsechain.com",
+        "url": "https://rpc.pulsechain.com",
+        "kind": "rpc"
+      },
+      {
+        "id": "pls-publicnode",
+        "name": "PLS PublicNode",
+        "url": "https://pulsechain.publicnode.com",
+        "kind": "rpc"
+      },
+      {
+        "id": "pls-lite",
+        "name": "Project Pi lite",
+        "url": "https://rpc.lite.projectpi.xyz",
+        "kind": "rpc"
+      }
+    ],
+    "contracts": {
+      "tokenMediator": "0x4fD0aaa7506f3d9cB8274bdB946Ec42A1b8751Ef",
+      "plsMediator": "0x0e18d0d556b652794EF12Bf68B2dC857EF5f3996",
+      "amb": "0x6ef79FD6f9f840264332884240539Ed7A2dA8b2b",
+      "validators": "0x0fd542ff87cd22db5402c92decb13d2bdfb995b7"
+    }
+  },
+  "sides": [
+    {
+      "id": "bridge-site",
+      "name": "bridge.pulsechain.com",
+      "url": "https://bridge.pulsechain.com/",
+      "kind": "http"
+    }
+  ]
+}
