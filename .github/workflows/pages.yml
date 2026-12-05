@@ -1,4 +1,4 @@
-name: Deploy GitHub Pages
+﻿name: Deploy GitHub Pages
 
 on:
   push:
@@ -23,15 +23,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Assemble static site
+      - name: Assemble redirect site
         run: |
           mkdir _site
-          cp -r public/* _site/
-          cp config.json _site/config.json
-          cp lib/probe-core.mjs _site/probe-core.js
-          cp public/projects-static.json _site/projects-static.json
+          cp public/index.html _site/index.html
           printf '' > _site/.nojekyll
           test -f README.md && cp README.md _site/ || true
+          test -f LICENSE && cp LICENSE _site/ || true
 
       - uses: actions/configure-pages@v5
 

@@ -3,91 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pulse Bridge Heartbeat — OmniBridge uptime</title>
-  <meta name="description" content="Live PulseChain ↔ Ethereum OmniBridge heartbeat. Separates bridge contract health from flaky RPCs and the website." />
+  <title>Pulse Heartbeats — Bridge</title>
+  <meta name="description" content="Moved into the Pulse Heartbeats suite (Bridge tab)." />
   <meta name="theme-color" content="#000000" />
-  <style>html,body{background:#000;color:#e8e4dc;margin:0}</style>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=1" />
+  <meta http-equiv="refresh" content="0;url=https://ihelpmaybe.github.io/pulse-heartbeat/#bridge" />
+  <link rel="canonical" href="https://ihelpmaybe.github.io/pulse-heartbeat/#bridge" />
+  <style>html,body{background:#000;color:#e8e4dc;margin:0;font-family:system-ui,sans-serif}a{color:#3ecf8e}main{padding:2rem 1.25rem;max-width:36rem}</style>
+  <script>
+    location.replace("https://ihelpmaybe.github.io/pulse-heartbeat/#bridge" + (location.search || ""));
+  </script>
 </head>
 <body>
-  <div class="projects-wrap projects-fixed">
-    <button type="button" class="projects-btn" id="btnProjects" aria-expanded="false" aria-haspopup="true">
-      Projects
-      <span class="chev" aria-hidden="true">▾</span>
-    </button>
-    <div class="projects-menu" id="projectsMenu" hidden>
-      <div class="projects-head">Other projects</div>
-      <div class="projects-list" id="projectsList">Loading…</div>
-    </div>
-  </div>
-  <div class="shell">
-    <header class="top">
-      <div>
-        <h1 class="brand">Pulse Bridge <span>Heartbeat</span></h1>
-        <p class="sub">Is the OmniBridge down — or just someone’s RPC / the website?</p>
-      </div>
-      <div class="meta" id="meta">Loading…</div>
-    </header>
-
-    <section class="hero">
-      <div class="verdict-card" id="verdictCard" data-verdict="UP">
-        <div>
-          <div class="verdict-label"><span class="beat" aria-hidden="true"></span> Bridge verdict</div>
-          <p class="verdict-big" id="verdictBig">…</p>
-          <p class="verdict-detail" id="verdictDetail">Probing ETH + Pulse bridge contracts…</p>
-        </div>
-      </div>
-      <div class="share-box">
-        <h2>Reply when someone says “the bridge is down”</h2>
-        <div class="share-text" id="shareText">—</div>
-        <div class="actions">
-          <button type="button" class="primary" id="btnCopy">Copy share line</button>
-          <button type="button" id="btnProbe">Check now</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="stats" id="stats"></section>
-
-    <div class="section-head">
-      <h2>Recent checks</h2>
-      <p>Green = bridge contracts answering · red = both sides unread</p>
-    </div>
-    <div class="chart-wrap" id="chart"></div>
-
-    <div class="section-head">
-      <h2>Bridge sides</h2>
-      <p id="bridgeSummary">—</p>
-    </div>
-    <div class="grid" id="bridgeGrid"></div>
-
-    <div class="section-head">
-      <h2>RPCs (ETH + Pulse)</h2>
-      <p id="rpcSummary">—</p>
-    </div>
-    <div class="grid" id="rpcGrid"></div>
-
-    <div class="section-head">
-      <h2>Website (side signal)</h2>
-      <p>Site outage ≠ bridge halt — contracts can still answer</p>
-    </div>
-    <div class="grid" id="explorerGrid"></div>
-
-    <p class="note">
-      Bridge uptime counts <strong>UP</strong> and <strong>DEGRADED</strong> as alive
-      (at least one side’s validator contract returned a valid set).
-      A dead public RPC or a down <code>bridge.pulsechain.com</code> is not by itself
-      “the OmniBridge is dead.” This GitHub Pages build probes from your browser and
-      keeps history in localStorage; <code>npm start</code> accumulates shared disk history.
-    </p>
-
-    <div id="ihmb-footer"></div>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
-  <script type="module" src="app.js?v=1"></script>
-  <script src="https://ihelpmaybe.github.io/footer.js" defer></script>
+  <main>
+    <p>Bridge heartbeat now lives in the suite.</p>
+    <p><a href="https://ihelpmaybe.github.io/pulse-heartbeat/#bridge">Open Pulse Heartbeats → Bridge</a></p>
+  </main>
 </body>
 </html>
